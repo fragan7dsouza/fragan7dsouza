@@ -1,6 +1,6 @@
 # Fragan D'Souza
 
-SDE Intern at **TRiO AI** · Final year CSE student at NMAM Institute of Technology, Mangalore
+Final year CSE student at NMAM Institute of Technology, Nitte 
 
 I build ML systems, full stack apps and security tools. At TRiO AI I'm working on a real time financial analysis system: WebSocket market feeds, ML models for price direction and volatility regime detection, and an LLM layer that reasons over those signals.
 
